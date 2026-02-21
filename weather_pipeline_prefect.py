@@ -193,7 +193,7 @@ def weather_pipeline(city: str = "San José", country_code: str = "CR"):
     # 5) Load to MongoDB
     n = load_to_mongo(final_df)
 
-    print(f"Pipeline completado ✅ Registros upserted: {n}")
+    print(f"Pipeline completado. Registros upserted: {n}")
     return n
 
 if __name__ == "__main__":
